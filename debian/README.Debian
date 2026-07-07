@@ -1,0 +1,7 @@
+mpire for Debian
+---------------
+
+There was no man for mpire-dashboard script, but a man for mpire describing among other things mpire-dashboard.
+mpire and mpire-dashboard are the same aliased man for convenience.
+
+ -- Christian Bayle <bayle@debian.org>  Sat, 15 Mar 2025 02:41:53 +0100

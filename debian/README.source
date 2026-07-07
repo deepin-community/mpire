@@ -1,0 +1,17 @@
+mpire for Debian
+----------------
+
+This package was initially built using 
+py2dsp --build mpire and dh_make -cexpat --python 
+adding Build-Depends: 
+ python3-numpy,
+ python3-multiprocess,
+ python3-ipywidgets,
+ python3-pytest,
+ dh-sequence-python3,
+ python3-rich,
+ ...
+Until all worked
+All lintian outputs were cleaned except 3 minor typo in upstream man.
+It was packaged as a requirement for rocm-docs-core so feel free to modify.
+Uscan is using pypi.debian.net redirector as an effect of py2dsp.

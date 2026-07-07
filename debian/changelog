@@ -1,5 +1,39 @@
-template-repository (1.0-1) unstable; urgency=medium
+mpire (2.10.2-6) unstable; urgency=medium
 
-  * Initial release
+  * Remove a test not working with python3.14 (Closes: #1125026)
+  * Update watch file to v5
+  * Bump standards version to 4.7.3
+  * Fix source overrides
 
- -- Tsic404 <liuheng@deepin.org>  Sat, 28 Jan 2023 13:46:49 +0800
+ -- Christian Bayle <bayle@debian.org>  Sat, 31 Jan 2026 23:47:09 +0100
+
+mpire (2.10.2-5) unstable; urgency=medium
+
+  * Set Multi-Arch: foreign
+
+ -- Christian Bayle <bayle@debian.org>  Sun, 21 Sep 2025 15:31:27 +0200
+
+mpire (2.10.2-4) unstable; urgency=medium
+
+  * Remove unstable test_pool test from autopkgtest
+
+ -- Christian Bayle <bayle@debian.org>  Sun, 21 Sep 2025 08:58:11 +0200
+
+mpire (2.10.2-3) unstable; urgency=medium
+
+  * Fix unreproducible build
+
+ -- Christian Bayle <bayle@debian.org>  Mon, 14 Apr 2025 11:44:51 +0200
+
+mpire (2.10.2-2) unstable; urgency=medium
+
+  * Workaround python2 interpreter in mpire-dashboard
+  * Source only upload
+
+ -- Christian Bayle <bayle@debian.org>  Mon, 14 Apr 2025 02:31:28 +0200
+
+mpire (2.10.2-1) unstable; urgency=medium
+
+  * Initial release (Closes: #1099951)
+
+ -- Christian Bayle <bayle@debian.org>  Sun, 16 Mar 2025 10:09:56 +0100

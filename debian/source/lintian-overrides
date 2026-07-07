@@ -1,0 +1,2 @@
+# Dependancy replaced with symlink, see /usr/lib/python3/dist-packages/mpire/dashboard/static dir
+mpire source: build-depends-on-obsolete-bootstrap Build-Depends fonts-glyphicons-halflings
