@@ -1,0 +1,11 @@
+.idea
+__pycache__
+build
+_build
+dist
+*.egg-info
+.eggs
+.pytest_cache
+
+# MacOS
+.DS_store

@@ -1,0 +1,4 @@
+# False positive, The manapage gives a Python traceback exemple
+python3-mpire: python-traceback-in-manpage [usr/share/man/man1/mpire.1.gz]
+# General documention about mpire, not only mpire python api symlink to mpire-dashboard
+python3-mpire: spare-manual-page [usr/share/man/man1/mpire.1.gz]
